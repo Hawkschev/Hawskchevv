@@ -1,185 +1,79 @@
+🌌 Welcome to Hawks's GitHub
 
-<!-- ===================================================== -->
-<!-- HAWSK | GITHUB PROFILE README                          -->
-<!-- Theme: Tokyo Night                                     -->
-<!-- ===================================================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,50:0B1628,100:101D30&height=190&section=header&text=Welcome%20to%20Hawks's%20GitHub&fontSize=30&fontColor=E6EDF3&fontAlignY=45&animation=fadeIn&desc=Technology%20%7C%20Science%20%7C%20Knowledge&descSize=13&descAlignY=68" />
+</p>---
 
-<div align="center">
+CONNECT WITH ME
 
-  <h1>HAWSK</h1>
+<p align="center">
+  <a href="https://instagram.com/mayconcostacoelho">
+    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E6EDF3" />
+  </a>
+  <a href="mailto:mayconcostacoelhopessoal@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=E6EDF3" />
+  </a>
+</p>---
 
-  <p>
-    <code>Software Development</code> ·
-    <code>Cybersecurity</code> ·
-    <code>Technology</code>
-  </p>
+ABOUT ME
 
-  <p>
-    Exploring the world of software, systems and digital infrastructure.
-  </p>
-
-  <p>
-    <a href="https://github.com/GITHUB_USERNAME">
-      <img src="https://img.shields.io/badge/GitHub-1A1B26?style=flat-square&logo=github&logoColor=C0CAF5" alt="GitHub"/>
-    </a>
-    <a href="https://instagram.com/_.mayconcoelho">
-      <img src="https://img.shields.io/badge/Instagram-1A1B26?style=flat-square&logo=instagram&logoColor=BB9AF7" alt="Instagram"/>
-    </a>
-    <a href="https://tiktok.com/@_.mayconcoelho">
-      <img src="https://img.shields.io/badge/TikTok-1A1B26?style=flat-square&logo=tiktok&logoColor=C0CAF5" alt="TikTok"/>
-    </a>
-  </p>
-
-</div>
-
----
-
-## About
-
-I am HAWSK, a young aspiring developer from Brazil with an interest in understanding how technology works.
-
-My interests include:
-
-- Software development and programming.
-- Computer systems and digital infrastructure.
-- Linux, command-line tools and terminal environments.
-- Ethical hacking and cybersecurity.
-- Open-source software and developer tools.
-
-I believe in learning through experimentation, building personal projects and continuously improving my technical knowledge.
-
----
-
-## Technologies
-
-Technologies I am exploring, using and learning throughout my development journey.
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,go,rust,php,ruby,kotlin,swift&theme=dark" alt="Programming language icons"/>
-</p>
-
-### Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Web development icons"/>
-</p>
-
-### Operating Systems & Environments
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,windows&theme=dark" alt="Operating systems and environments"/>
-</p>
-
-**Additional environment:** Termux
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vim&theme=dark" alt="Development tools"/>
-</p>
-
-### Learning Status
-
-| Status | Meaning |
-|:---|:---|
-| Familiar | Understands the fundamentals |
-| Using | Applies in personal projects |
-| Learning | Currently studying |
-| Exploring | Interested in learning |
-
-> These categories are intentionally left open for individual classification. Listing a technology does not imply proficiency.
-
----
-
-## Projects
-
-Personal projects, experiments and tools developed throughout my learning journey.
-
-<!--
-PROJECT TEMPLATE
-
-### Project Name
-
-Short description of the project.
-
-- Technologies: Python, JavaScript, etc.
-- Status: In development / Completed
-- Repository: https://github.com/GITHUB_USERNAME/REPOSITORY
-
--->
-
-No featured repositories listed yet.
-
-New projects will be added here as they become ready to share.
-
-
-## GitHub Analytics
-
-<div align="center">
-
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Hawskchevv&show_icons=true&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7"
-    width="49%"
-    alt="HAWSK GitHub Statistics"
-  />
-
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hawskchevv&layout=compact&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=C0CAF5"
-    width="49%"
-    alt="HAWSK Most Used Languages"
-  />
-
+<h3 align="center">Hello, I'm Hawks! 👋</h3><p align="center">
+  I'm a hobbyist programmer with a strong curiosity about technology, science and the world around us.
   <br/><br/>
-
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=Hawskchevv&theme=tokyonight&hide_border=true&background=1A1B26&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF"
-    width="80%"
-    alt="HAWSK Contribution Streak"
-  />
-
-</div>
-
-
----
-
-## Connect
-
-<div align="center">
-
-  <a href="https://github.com/GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-1A1B26?style=flat-square&logo=github&logoColor=C0CAF5" alt="GitHub"/>
-  </a>
-
-  <a href="https://instagram.com/_.mayconcoelho">
-    <img src="https://img.shields.io/badge/Instagram-1A1B26?style=flat-square&logo=instagram&logoColor=BB9AF7" alt="Instagram"/>
-  </a>
-
-  <a href="https://tiktok.com/@_.mayconcoelho">
-    <img src="https://img.shields.io/badge/TikTok-1A1B26?style=flat-square&logo=tiktok&logoColor=C0CAF5" alt="TikTok"/>
-  </a>
-
-  <img src="https://img.shields.io/badge/Discord-hawskchevv-1A1B26?style=flat-square&logo=discord&logoColor=7AA2F7" alt="Discord: hawskchevv"/>
-
-</div>
-
----
-
-<div align="center">
-
-  <sub><strong>HAWSK</strong></sub>
-
+  I enjoy exploring programming, playing video games, learning about astronomy and discovering more about military aviation, especially fighter jets.
+  <br/><br/>
+  I believe knowledge has no limits, and I'm always looking for something new to learn, explore and understand.
+</p><p align="center">
+  <b>Interests:</b> Science, Knowledge, Programming, Astronomy, Aviation & Video Games
   <br/>
+  <b>Focus:</b> Continuous Learning & Software Development
+  <br/>
+  <b>Mindset:</b> Curiosity, Creativity & Exploration
+</p>---
 
-  <sub>Always learning. Always building.</sub>
+TECHNOLOGIES
 
-  <br/><br/>
+Core Technologies
 
-  <sub>継続は力なり — Consistency is strength.</sub>
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-0D1117?style=for-the-badge&logo=rust&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=E6EDF3" />
+</p>Frameworks & Libraries
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=E6EDF3" />
+</p>Team Collaboration
 
-<!-- ===================================================== -->
-<!-- END OF README                                          -->
-<!-- ===================================================== -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E6EDF3" />
+  <img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=E6EDF3" />
+</p>---
+
+STATISTICS
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hawskchevv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9&icon_color=8BA3C7&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hawskchevv&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9" />
+</p>---
+
+CONTRIBUTION STREAK
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=hawskchevv&theme=transparent&hide_border=true&background=0D1117&ring=8BA3C7&fire=8BA3C7&currStreakLabel=E6EDF3&sideLabels=C9D1D9&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" />
+</p>---
+
+CONTRIBUTION GRAPH
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hawskchevv&bg_color=0D1117&color=C9D1D9&line=8BA3C7&point=E6EDF3&area=true&area_color=18283D&hide_border=true&custom_title=Contribution%20Activity" />
+</p>---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,100:101D30&height=70&section=footer" width="100%" />
+</p><p align="center">
+  <sub>© 2026 Hawks · Built with curiosity and passion.</sub>
+</p>
